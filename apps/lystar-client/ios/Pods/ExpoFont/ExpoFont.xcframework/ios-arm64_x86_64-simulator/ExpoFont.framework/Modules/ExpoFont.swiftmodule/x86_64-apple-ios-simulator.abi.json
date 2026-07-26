@@ -1,0 +1,3025 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "ExpoFont",
+    "printedName": "ExpoFont",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Exported",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Exported"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ExpoModulesCore",
+        "printedName": "ExpoModulesCore",
+        "declKind": "Import",
+        "moduleName": "ExpoFont"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FontFileNotFoundException",
+        "printedName": "FontFileNotFoundException",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "reason",
+            "printedName": "reason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont0B21FileNotFoundExceptionC6reasonSSvp",
+            "mangledName": "$s8ExpoFont0B21FileNotFoundExceptionC6reasonSSvp",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont0B21FileNotFoundExceptionC6reasonSSvg",
+                "mangledName": "$s8ExpoFont0B21FileNotFoundExceptionC6reasonSSvg",
+                "moduleName": "ExpoFont",
+                "overriding": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:file:line:function:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FontFileNotFoundException",
+                "printedName": "ExpoFont.FontFileNotFoundException",
+                "usr": "s:8ExpoFont0B21FileNotFoundExceptionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "paramValueOwnership": "Owned",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "hasDefaultArg": true,
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont0B21FileNotFoundExceptionC_4file4line8functionACSS_SSSuSStcfc",
+            "mangledName": "$s8ExpoFont0B21FileNotFoundExceptionC_4file4line8functionACSS_SSSuSStcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Override",
+              "UsableFromInline"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8ExpoFont0B21FileNotFoundExceptionC",
+        "mangledName": "$s8ExpoFont0B21FileNotFoundExceptionC",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "superclassUsr": "s:15ExpoModulesCore16GenericExceptionC",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ExpoModulesCore.GenericException<Swift.String>",
+          "ExpoModulesCore.Exception"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ChainableException",
+            "printedName": "ChainableException",
+            "usr": "s:15ExpoModulesCore18ChainableExceptionP",
+            "mangledName": "$s15ExpoModulesCore18ChainableExceptionP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CodedError",
+            "printedName": "CodedError",
+            "usr": "s:15ExpoModulesCore10CodedErrorP",
+            "mangledName": "$s15ExpoModulesCore10CodedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "JavaScriptThrowable",
+            "printedName": "JavaScriptThrowable",
+            "usr": "s:14ExpoModulesJSI19JavaScriptThrowableP",
+            "mangledName": "$s14ExpoModulesJSI19JavaScriptThrowableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FontCreationFailedException",
+        "printedName": "FontCreationFailedException",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "reason",
+            "printedName": "reason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont0B23CreationFailedExceptionC6reasonSSvp",
+            "mangledName": "$s8ExpoFont0B23CreationFailedExceptionC6reasonSSvp",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont0B23CreationFailedExceptionC6reasonSSvg",
+                "mangledName": "$s8ExpoFont0B23CreationFailedExceptionC6reasonSSvg",
+                "moduleName": "ExpoFont",
+                "overriding": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:file:line:function:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FontCreationFailedException",
+                "printedName": "ExpoFont.FontCreationFailedException",
+                "usr": "s:8ExpoFont0B23CreationFailedExceptionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "paramValueOwnership": "Owned",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "hasDefaultArg": true,
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont0B23CreationFailedExceptionC_4file4line8functionACSS_SSSuSStcfc",
+            "mangledName": "$s8ExpoFont0B23CreationFailedExceptionC_4file4line8functionACSS_SSSuSStcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Override",
+              "UsableFromInline"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8ExpoFont0B23CreationFailedExceptionC",
+        "mangledName": "$s8ExpoFont0B23CreationFailedExceptionC",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "superclassUsr": "s:15ExpoModulesCore16GenericExceptionC",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ExpoModulesCore.GenericException<Swift.String>",
+          "ExpoModulesCore.Exception"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ChainableException",
+            "printedName": "ChainableException",
+            "usr": "s:15ExpoModulesCore18ChainableExceptionP",
+            "mangledName": "$s15ExpoModulesCore18ChainableExceptionP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CodedError",
+            "printedName": "CodedError",
+            "usr": "s:15ExpoModulesCore10CodedErrorP",
+            "mangledName": "$s15ExpoModulesCore10CodedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "JavaScriptThrowable",
+            "printedName": "JavaScriptThrowable",
+            "usr": "s:14ExpoModulesJSI19JavaScriptThrowableP",
+            "mangledName": "$s14ExpoModulesJSI19JavaScriptThrowableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FontNoPostScriptException",
+        "printedName": "FontNoPostScriptException",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "reason",
+            "printedName": "reason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont0B21NoPostScriptExceptionC6reasonSSvp",
+            "mangledName": "$s8ExpoFont0B21NoPostScriptExceptionC6reasonSSvp",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont0B21NoPostScriptExceptionC6reasonSSvg",
+                "mangledName": "$s8ExpoFont0B21NoPostScriptExceptionC6reasonSSvg",
+                "moduleName": "ExpoFont",
+                "overriding": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:file:line:function:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FontNoPostScriptException",
+                "printedName": "ExpoFont.FontNoPostScriptException",
+                "usr": "s:8ExpoFont0B21NoPostScriptExceptionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "paramValueOwnership": "Owned",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "hasDefaultArg": true,
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont0B21NoPostScriptExceptionC_4file4line8functionACSS_SSSuSStcfc",
+            "mangledName": "$s8ExpoFont0B21NoPostScriptExceptionC_4file4line8functionACSS_SSSuSStcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Override",
+              "UsableFromInline"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8ExpoFont0B21NoPostScriptExceptionC",
+        "mangledName": "$s8ExpoFont0B21NoPostScriptExceptionC",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "superclassUsr": "s:15ExpoModulesCore16GenericExceptionC",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ExpoModulesCore.GenericException<Swift.String>",
+          "ExpoModulesCore.Exception"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ChainableException",
+            "printedName": "ChainableException",
+            "usr": "s:15ExpoModulesCore18ChainableExceptionP",
+            "mangledName": "$s15ExpoModulesCore18ChainableExceptionP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CodedError",
+            "printedName": "CodedError",
+            "usr": "s:15ExpoModulesCore10CodedErrorP",
+            "mangledName": "$s15ExpoModulesCore10CodedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "JavaScriptThrowable",
+            "printedName": "JavaScriptThrowable",
+            "usr": "s:14ExpoModulesJSI19JavaScriptThrowableP",
+            "mangledName": "$s14ExpoModulesJSI19JavaScriptThrowableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FontRegistrationErrorInfo",
+        "printedName": "FontRegistrationErrorInfo",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "fontFamilyAlias",
+            "printedName": "fontFamilyAlias",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont0B21RegistrationErrorInfoV15fontFamilyAliasSSvp",
+            "mangledName": "$s8ExpoFont0B21RegistrationErrorInfoV15fontFamilyAliasSSvp",
+            "moduleName": "ExpoFont",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont0B21RegistrationErrorInfoV15fontFamilyAliasSSvg",
+                "mangledName": "$s8ExpoFont0B21RegistrationErrorInfoV15fontFamilyAliasSSvg",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "cfError",
+            "printedName": "cfError",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CFError",
+                "printedName": "CoreFoundation.CFError",
+                "usr": "c:@T@CFErrorRef"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont0B21RegistrationErrorInfoV02cfD0So10CFErrorRefavp",
+            "mangledName": "$s8ExpoFont0B21RegistrationErrorInfoV02cfD0So10CFErrorRefavp",
+            "moduleName": "ExpoFont",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 1,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CFError",
+                    "printedName": "CoreFoundation.CFError",
+                    "usr": "c:@T@CFErrorRef"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont0B21RegistrationErrorInfoV02cfD0So10CFErrorRefavg",
+                "mangledName": "$s8ExpoFont0B21RegistrationErrorInfoV02cfD0So10CFErrorRefavg",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ctFontManagerError",
+            "printedName": "ctFontManagerError",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreText.CTFontManagerError?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CTFontManagerError",
+                    "printedName": "CoreText.CTFontManagerError",
+                    "usr": "c:@E@CTFontManagerError"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont0B21RegistrationErrorInfoV02ctb7ManagerD0So06CTFontgD0VSgvp",
+            "mangledName": "$s8ExpoFont0B21RegistrationErrorInfoV02ctb7ManagerD0So06CTFontgD0VSgvp",
+            "moduleName": "ExpoFont",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreText.CTFontManagerError?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CTFontManagerError",
+                        "printedName": "CoreText.CTFontManagerError",
+                        "usr": "c:@E@CTFontManagerError"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont0B21RegistrationErrorInfoV02ctb7ManagerD0So06CTFontgD0VSgvg",
+                "mangledName": "$s8ExpoFont0B21RegistrationErrorInfoV02ctb7ManagerD0So06CTFontgD0VSgvg",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(fontFamilyAlias:cfError:ctFontManagerError:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FontRegistrationErrorInfo",
+                "printedName": "ExpoFont.FontRegistrationErrorInfo",
+                "usr": "s:8ExpoFont0B21RegistrationErrorInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CFError",
+                "printedName": "CoreFoundation.CFError",
+                "usr": "c:@T@CFErrorRef"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreText.CTFontManagerError?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CTFontManagerError",
+                    "printedName": "CoreText.CTFontManagerError",
+                    "usr": "c:@E@CTFontManagerError"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont0B21RegistrationErrorInfoV15fontFamilyAlias02cfD002ctb7ManagerD0ACSS_So10CFErrorRefaSo06CTFontkD0VSgtcfc",
+            "mangledName": "$s8ExpoFont0B21RegistrationErrorInfoV15fontFamilyAlias02cfD002ctb7ManagerD0ACSS_So10CFErrorRefaSo06CTFontkD0VSgtcfc",
+            "moduleName": "ExpoFont",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8ExpoFont0B21RegistrationErrorInfoV",
+        "mangledName": "$s8ExpoFont0B21RegistrationErrorInfoV",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FontRegistrationFailedException",
+        "printedName": "FontRegistrationFailedException",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "reason",
+            "printedName": "reason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont0B27RegistrationFailedExceptionC6reasonSSvp",
+            "mangledName": "$s8ExpoFont0B27RegistrationFailedExceptionC6reasonSSvp",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont0B27RegistrationFailedExceptionC6reasonSSvg",
+                "mangledName": "$s8ExpoFont0B27RegistrationFailedExceptionC6reasonSSvg",
+                "moduleName": "ExpoFont",
+                "overriding": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:file:line:function:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FontRegistrationFailedException",
+                "printedName": "ExpoFont.FontRegistrationFailedException",
+                "usr": "s:8ExpoFont0B27RegistrationFailedExceptionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FontRegistrationErrorInfo",
+                "printedName": "ExpoFont.FontRegistrationErrorInfo",
+                "paramValueOwnership": "Owned",
+                "usr": "s:8ExpoFont0B21RegistrationErrorInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "hasDefaultArg": true,
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont0B27RegistrationFailedExceptionC_4file4line8functionAcA0bC9ErrorInfoV_SSSuSStcfc",
+            "mangledName": "$s8ExpoFont0B27RegistrationFailedExceptionC_4file4line8functionAcA0bC9ErrorInfoV_SSSuSStcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Override",
+              "UsableFromInline"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8ExpoFont0B27RegistrationFailedExceptionC",
+        "mangledName": "$s8ExpoFont0B27RegistrationFailedExceptionC",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "superclassUsr": "s:15ExpoModulesCore16GenericExceptionC",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ExpoModulesCore.GenericException<ExpoFont.FontRegistrationErrorInfo>",
+          "ExpoModulesCore.Exception"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ChainableException",
+            "printedName": "ChainableException",
+            "usr": "s:15ExpoModulesCore18ChainableExceptionP",
+            "mangledName": "$s15ExpoModulesCore18ChainableExceptionP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CodedError",
+            "printedName": "CodedError",
+            "usr": "s:15ExpoModulesCore10CodedErrorP",
+            "mangledName": "$s15ExpoModulesCore10CodedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "JavaScriptThrowable",
+            "printedName": "JavaScriptThrowable",
+            "usr": "s:14ExpoModulesJSI19JavaScriptThrowableP",
+            "mangledName": "$s14ExpoModulesJSI19JavaScriptThrowableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UnregisteringFontFailedException",
+        "printedName": "UnregisteringFontFailedException",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "reason",
+            "printedName": "reason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont013UnregisteringB15FailedExceptionC6reasonSSvp",
+            "mangledName": "$s8ExpoFont013UnregisteringB15FailedExceptionC6reasonSSvp",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont013UnregisteringB15FailedExceptionC6reasonSSvg",
+                "mangledName": "$s8ExpoFont013UnregisteringB15FailedExceptionC6reasonSSvg",
+                "moduleName": "ExpoFont",
+                "overriding": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:file:line:function:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UnregisteringFontFailedException",
+                "printedName": "ExpoFont.UnregisteringFontFailedException",
+                "usr": "s:8ExpoFont013UnregisteringB15FailedExceptionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CFError",
+                "printedName": "CoreFoundation.CFError",
+                "paramValueOwnership": "Owned",
+                "usr": "c:@T@CFErrorRef"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "hasDefaultArg": true,
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont013UnregisteringB15FailedExceptionC_4file4line8functionACSo10CFErrorRefa_SSSuSStcfc",
+            "mangledName": "$s8ExpoFont013UnregisteringB15FailedExceptionC_4file4line8functionACSo10CFErrorRefa_SSSuSStcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Override",
+              "UsableFromInline"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8ExpoFont013UnregisteringB15FailedExceptionC",
+        "mangledName": "$s8ExpoFont013UnregisteringB15FailedExceptionC",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "superclassUsr": "s:15ExpoModulesCore16GenericExceptionC",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ExpoModulesCore.GenericException<CoreFoundation.CFError>",
+          "ExpoModulesCore.Exception"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ChainableException",
+            "printedName": "ChainableException",
+            "usr": "s:15ExpoModulesCore18ChainableExceptionP",
+            "mangledName": "$s15ExpoModulesCore18ChainableExceptionP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CodedError",
+            "printedName": "CodedError",
+            "usr": "s:15ExpoModulesCore10CodedErrorP",
+            "mangledName": "$s15ExpoModulesCore10CodedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "JavaScriptThrowable",
+            "printedName": "JavaScriptThrowable",
+            "usr": "s:14ExpoModulesJSI19JavaScriptThrowableP",
+            "mangledName": "$s14ExpoModulesJSI19JavaScriptThrowableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CreateImageException",
+        "printedName": "CreateImageException",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "reason",
+            "printedName": "reason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont20CreateImageExceptionC6reasonSSvp",
+            "mangledName": "$s8ExpoFont20CreateImageExceptionC6reasonSSvp",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20CreateImageExceptionC6reasonSSvg",
+                "mangledName": "$s8ExpoFont20CreateImageExceptionC6reasonSSvg",
+                "moduleName": "ExpoFont",
+                "overriding": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(file:line:function:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CreateImageException",
+                "printedName": "ExpoFont.CreateImageException",
+                "usr": "s:8ExpoFont20CreateImageExceptionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "hasDefaultArg": true,
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont20CreateImageExceptionC4file4line8functionACSS_SuSStcfc",
+            "mangledName": "$s8ExpoFont20CreateImageExceptionC4file4line8functionACSS_SuSStcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Override",
+              "UsableFromInline"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(name:description:code:file:line:function:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CreateImageException",
+                "printedName": "ExpoFont.CreateImageException",
+                "usr": "s:8ExpoFont20CreateImageExceptionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "hasDefaultArg": true,
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont20CreateImageExceptionC4name11description4code4file4line8functionACSS_S2SSgSSSuSStcfc",
+            "mangledName": "$s8ExpoFont20CreateImageExceptionC4name11description4code4file4line8functionACSS_S2SSgSSSuSStcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Override",
+              "UsableFromInline"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8ExpoFont20CreateImageExceptionC",
+        "mangledName": "$s8ExpoFont20CreateImageExceptionC",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "superclassUsr": "s:15ExpoModulesCore9ExceptionC",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ExpoModulesCore.Exception"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ChainableException",
+            "printedName": "ChainableException",
+            "usr": "s:15ExpoModulesCore18ChainableExceptionP",
+            "mangledName": "$s15ExpoModulesCore18ChainableExceptionP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CodedError",
+            "printedName": "CodedError",
+            "usr": "s:15ExpoModulesCore10CodedErrorP",
+            "mangledName": "$s15ExpoModulesCore10CodedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "JavaScriptThrowable",
+            "printedName": "JavaScriptThrowable",
+            "usr": "s:14ExpoModulesJSI19JavaScriptThrowableP",
+            "mangledName": "$s14ExpoModulesJSI19JavaScriptThrowableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SaveImageException",
+        "printedName": "SaveImageException",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "reason",
+            "printedName": "reason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont18SaveImageExceptionC6reasonSSvp",
+            "mangledName": "$s8ExpoFont18SaveImageExceptionC6reasonSSvp",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont18SaveImageExceptionC6reasonSSvg",
+                "mangledName": "$s8ExpoFont18SaveImageExceptionC6reasonSSvg",
+                "moduleName": "ExpoFont",
+                "overriding": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:file:line:function:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SaveImageException",
+                "printedName": "ExpoFont.SaveImageException",
+                "usr": "s:8ExpoFont18SaveImageExceptionC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "paramValueOwnership": "Owned",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "hasDefaultArg": true,
+                "usr": "s:Su"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont18SaveImageExceptionC_4file4line8functionACSS_SSSuSStcfc",
+            "mangledName": "$s8ExpoFont18SaveImageExceptionC_4file4line8functionACSS_SSSuSStcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Override",
+              "UsableFromInline"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8ExpoFont18SaveImageExceptionC",
+        "mangledName": "$s8ExpoFont18SaveImageExceptionC",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "superclassUsr": "s:15ExpoModulesCore16GenericExceptionC",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ExpoModulesCore.GenericException<Swift.String>",
+          "ExpoModulesCore.Exception"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ChainableException",
+            "printedName": "ChainableException",
+            "usr": "s:15ExpoModulesCore18ChainableExceptionP",
+            "mangledName": "$s15ExpoModulesCore18ChainableExceptionP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CodedError",
+            "printedName": "CodedError",
+            "usr": "s:15ExpoModulesCore10CodedErrorP",
+            "mangledName": "$s15ExpoModulesCore10CodedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "JavaScriptThrowable",
+            "printedName": "JavaScriptThrowable",
+            "usr": "s:14ExpoModulesJSI19JavaScriptThrowableP",
+            "mangledName": "$s14ExpoModulesJSI19JavaScriptThrowableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ExpoModulesCore",
+        "printedName": "ExpoModulesCore",
+        "declKind": "Import",
+        "moduleName": "ExpoFont"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FontFamilyAliasManager",
+        "printedName": "FontFamilyAliasManager",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "hasAlias",
+            "printedName": "hasAlias(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8ExpoFont0B18FamilyAliasManagerV03hasD0ySbSSFZ",
+            "mangledName": "$s8ExpoFont0B18FamilyAliasManagerV03hasD0ySbSSFZ",
+            "moduleName": "ExpoFont",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setAlias",
+            "printedName": "setAlias(_:forFont:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8ExpoFont0B18FamilyAliasManagerV03setD0_03forB0ySS_SStFZ",
+            "mangledName": "$s8ExpoFont0B18FamilyAliasManagerV03setD0_03forB0ySS_SStFZ",
+            "moduleName": "ExpoFont",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "familyName",
+            "printedName": "familyName(forAlias:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8ExpoFont0B18FamilyAliasManagerV10familyName03forD0SSSgSS_tFZ",
+            "mangledName": "$s8ExpoFont0B18FamilyAliasManagerV10familyName03forD0SSSgSS_tFZ",
+            "moduleName": "ExpoFont",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FontFamilyAliasManager",
+                "printedName": "ExpoFont.FontFamilyAliasManager",
+                "usr": "s:8ExpoFont0B18FamilyAliasManagerV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont0B18FamilyAliasManagerVACycfc",
+            "mangledName": "$s8ExpoFont0B18FamilyAliasManagerVACycfc",
+            "moduleName": "ExpoFont",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8ExpoFont0B18FamilyAliasManagerV",
+        "mangledName": "$s8ExpoFont0B18FamilyAliasManagerV",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ExpoModulesCore",
+        "printedName": "ExpoModulesCore",
+        "declKind": "Import",
+        "moduleName": "ExpoFont"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FontLoaderModule",
+        "printedName": "FontLoaderModule",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(appContext:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FontLoaderModule",
+                "printedName": "ExpoFont.FontLoaderModule",
+                "usr": "s:8ExpoFont0B12LoaderModuleC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AppContext",
+                "printedName": "ExpoModulesCore.AppContext",
+                "usr": "c:@M@ExpoModulesCore@objc(cs)EXAppContext"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont0B12LoaderModuleC10appContextAC0A11ModulesCore03AppF0C_tcfc",
+            "mangledName": "$s8ExpoFont0B12LoaderModuleC10appContextAC0A11ModulesCore03AppF0C_tcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "declAttributes": [
+              "Required",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "definition",
+            "printedName": "definition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ModuleDefinition",
+                "printedName": "ExpoModulesCore.ModuleDefinition",
+                "usr": "s:15ExpoModulesCore16ModuleDefinitionC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8ExpoFont0B12LoaderModuleC10definition0A11ModulesCore0D10DefinitionCyF",
+            "mangledName": "$s8ExpoFont0B12LoaderModuleC10definition0A11ModulesCore0D10DefinitionCyF",
+            "moduleName": "ExpoFont",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8ExpoFont0B12LoaderModuleC",
+        "mangledName": "$s8ExpoFont0B12LoaderModuleC",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "superclassUsr": "s:15ExpoModulesCore10BaseModuleC",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ExpoModulesCore.BaseModule"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "AnyModule",
+            "printedName": "AnyModule",
+            "usr": "s:15ExpoModulesCore9AnyModuleP",
+            "mangledName": "$s15ExpoModulesCore9AnyModuleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "AnyArgument",
+            "printedName": "AnyArgument",
+            "usr": "s:15ExpoModulesCore11AnyArgumentP",
+            "mangledName": "$s15ExpoModulesCore11AnyArgumentP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "ExpoFont"
+      },
+      {
+        "kind": "Function",
+        "name": "queryCustomNativeFonts",
+        "printedName": "queryCustomNativeFonts()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Array",
+            "printedName": "[Swift.String]",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "usr": "s:Sa"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:8ExpoFont22queryCustomNativeFontsSaySSGyF",
+        "mangledName": "$s8ExpoFont22queryCustomNativeFontsSaySSGyF",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "loadFont",
+        "printedName": "loadFont(fromUrl:alias:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "CGFont",
+            "printedName": "CoreGraphics.CGFont",
+            "usr": "c:@T@CGFontRef"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "CFURL",
+            "printedName": "CoreFoundation.CFURL",
+            "usr": "c:@T@CFURLRef"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "String",
+            "printedName": "Swift.String",
+            "usr": "s:SS"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:8ExpoFont04loadB07fromUrl5aliasSo9CGFontRefaSo8CFURLRefa_SStKF",
+        "mangledName": "$s8ExpoFont04loadB07fromUrl5aliasSo9CGFontRefaSo8CFURLRefa_SStKF",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "throwing": true,
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "registerFont",
+        "printedName": "registerFont(fontUrl:fontFamilyAlias:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "CFURL",
+            "printedName": "CoreFoundation.CFURL",
+            "usr": "c:@T@CFURLRef"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "String",
+            "printedName": "Swift.String",
+            "usr": "s:SS"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:8ExpoFont08registerB07fontUrl0D11FamilyAliasySo8CFURLRefa_SStKF",
+        "mangledName": "$s8ExpoFont08registerB07fontUrl0D11FamilyAliasySo8CFURLRefa_SStKF",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "throwing": true,
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "unregisterFont",
+        "printedName": "unregisterFont(url:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "CFURL",
+            "printedName": "CoreFoundation.CFURL",
+            "usr": "c:@T@CFURLRef"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:8ExpoFont010unregisterB03urlSbSo8CFURLRefa_tKF",
+        "mangledName": "$s8ExpoFont010unregisterB03urlSbSo8CFURLRefa_tKF",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "throwing": true,
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Import",
+        "name": "ExpoModulesCore",
+        "printedName": "ExpoModulesCore",
+        "declKind": "Import",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FontUtilsModule",
+        "printedName": "FontUtilsModule",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "definition",
+            "printedName": "definition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ModuleDefinition",
+                "printedName": "ExpoModulesCore.ModuleDefinition",
+                "usr": "s:15ExpoModulesCore16ModuleDefinitionC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8ExpoFont0B11UtilsModuleC10definition0A11ModulesCore0D10DefinitionCyF",
+            "mangledName": "$s8ExpoFont0B11UtilsModuleC10definition0A11ModulesCore0D10DefinitionCyF",
+            "moduleName": "ExpoFont",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(appContext:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FontUtilsModule",
+                "printedName": "ExpoFont.FontUtilsModule",
+                "usr": "s:8ExpoFont0B11UtilsModuleC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AppContext",
+                "printedName": "ExpoModulesCore.AppContext",
+                "usr": "c:@M@ExpoModulesCore@objc(cs)EXAppContext"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont0B11UtilsModuleC10appContextAC0A11ModulesCore03AppF0C_tcfc",
+            "mangledName": "$s8ExpoFont0B11UtilsModuleC10appContextAC0A11ModulesCore03AppF0C_tcfc",
+            "moduleName": "ExpoFont",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Required"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8ExpoFont0B11UtilsModuleC",
+        "mangledName": "$s8ExpoFont0B11UtilsModuleC",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "superclassUsr": "s:15ExpoModulesCore10BaseModuleC",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ExpoModulesCore.BaseModule"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "AnyModule",
+            "printedName": "AnyModule",
+            "usr": "s:15ExpoModulesCore9AnyModuleP",
+            "mangledName": "$s15ExpoModulesCore9AnyModuleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "AnyArgument",
+            "printedName": "AnyArgument",
+            "usr": "s:15ExpoModulesCore11AnyArgumentP",
+            "mangledName": "$s15ExpoModulesCore11AnyArgumentP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "ExpoFont",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "ExpoModulesCore",
+        "printedName": "ExpoModulesCore",
+        "declKind": "Import",
+        "moduleName": "ExpoFont"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "RenderToImageOptions",
+        "printedName": "RenderToImageOptions",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "fontFamily",
+            "printedName": "fontFamily",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont20RenderToImageOptionsV10fontFamilySSvp",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsV10fontFamilySSvp",
+            "moduleName": "ExpoFont",
+            "declAttributes": [
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV10fontFamilySSvg",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV10fontFamilySSvg",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV10fontFamilySSvs",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV10fontFamilySSvs",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV10fontFamilySSvM",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV10fontFamilySSvM",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "_fontFamily",
+            "printedName": "_fontFamily",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Field",
+                "printedName": "ExpoModulesCore.Field<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:15ExpoModulesCore5FieldC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont20RenderToImageOptionsV11_fontFamily33_BE07301A2E5C96011B2D36140E113789LL0A11ModulesCore5FieldCySSGvp",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsV11_fontFamily33_BE07301A2E5C96011B2D36140E113789LL0A11ModulesCore5FieldCySSGvp",
+            "moduleName": "ExpoFont",
+            "implicit": true,
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 0,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "lineHeight",
+            "printedName": "lineHeight",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreGraphics.CGFloat?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont20RenderToImageOptionsV10lineHeight14CoreFoundation7CGFloatVSgvp",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsV10lineHeight12CoreGraphics7CGFloatVSgvp",
+            "moduleName": "ExpoFont",
+            "declAttributes": [
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreGraphics.CGFloat?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGFloat",
+                        "printedName": "CoreGraphics.CGFloat",
+                        "usr": "s:14CoreFoundation7CGFloatV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV10lineHeight14CoreFoundation7CGFloatVSgvg",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV10lineHeight12CoreGraphics7CGFloatVSgvg",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreGraphics.CGFloat?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGFloat",
+                        "printedName": "CoreGraphics.CGFloat",
+                        "usr": "s:14CoreFoundation7CGFloatV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV10lineHeight14CoreFoundation7CGFloatVSgvs",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV10lineHeight12CoreGraphics7CGFloatVSgvs",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV10lineHeight14CoreFoundation7CGFloatVSgvM",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV10lineHeight12CoreGraphics7CGFloatVSgvM",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "_lineHeight",
+            "printedName": "_lineHeight",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Field",
+                "printedName": "ExpoModulesCore.Field<CoreGraphics.CGFloat?>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreGraphics.CGFloat?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGFloat",
+                        "printedName": "CoreGraphics.CGFloat",
+                        "usr": "s:14CoreFoundation7CGFloatV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "usr": "s:15ExpoModulesCore5FieldC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont20RenderToImageOptionsV11_lineHeight33_BE07301A2E5C96011B2D36140E113789LL0A11ModulesCore5FieldCy0Q10Foundation7CGFloatVSgGvp",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsV11_lineHeight33_BE07301A2E5C96011B2D36140E113789LL0A11ModulesCore5FieldCy0Q8Graphics7CGFloatVSgGvp",
+            "moduleName": "ExpoFont",
+            "implicit": true,
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 1,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "size",
+            "printedName": "size",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont20RenderToImageOptionsV4size14CoreFoundation7CGFloatVvp",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsV4size12CoreGraphics7CGFloatVvp",
+            "moduleName": "ExpoFont",
+            "declAttributes": [
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV4size14CoreFoundation7CGFloatVvg",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV4size12CoreGraphics7CGFloatVvg",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV4size14CoreFoundation7CGFloatVvs",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV4size12CoreGraphics7CGFloatVvs",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV4size14CoreFoundation7CGFloatVvM",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV4size12CoreGraphics7CGFloatVvM",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "_size",
+            "printedName": "_size",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Field",
+                "printedName": "ExpoModulesCore.Field<CoreGraphics.CGFloat>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "usr": "s:15ExpoModulesCore5FieldC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont20RenderToImageOptionsV5_size33_BE07301A2E5C96011B2D36140E113789LL0A11ModulesCore5FieldCy0P10Foundation7CGFloatVGvp",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsV5_size33_BE07301A2E5C96011B2D36140E113789LL0A11ModulesCore5FieldCy0P8Graphics7CGFloatVGvp",
+            "moduleName": "ExpoFont",
+            "implicit": true,
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 2,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "color",
+            "printedName": "color",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont20RenderToImageOptionsV5color7SwiftUI5ColorVvp",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsV5color7SwiftUI5ColorVvp",
+            "moduleName": "ExpoFont",
+            "declAttributes": [
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV5color7SwiftUI5ColorVvg",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV5color7SwiftUI5ColorVvg",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV5color7SwiftUI5ColorVvs",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV5color7SwiftUI5ColorVvs",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV5color7SwiftUI5ColorVvM",
+                "mangledName": "$s8ExpoFont20RenderToImageOptionsV5color7SwiftUI5ColorVvM",
+                "moduleName": "ExpoFont",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "_color",
+            "printedName": "_color",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Field",
+                "printedName": "ExpoModulesCore.Field<SwiftUI.Color>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "usr": "s:15ExpoModulesCore5FieldC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8ExpoFont20RenderToImageOptionsV6_color33_BE07301A2E5C96011B2D36140E113789LL0A11ModulesCore5FieldCy7SwiftUI5ColorVGvp",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsV6_color33_BE07301A2E5C96011B2D36140E113789LL0A11ModulesCore5FieldCy7SwiftUI5ColorVGvp",
+            "moduleName": "ExpoFont",
+            "implicit": true,
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 3,
+            "hasStorage": true
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(fontFamily:lineHeight:size:color:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RenderToImageOptions",
+                "printedName": "ExpoFont.RenderToImageOptions",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreGraphics.CGFloat?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "hasDefaultArg": true,
+                "usr": "s:14CoreFoundation7CGFloatV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "hasDefaultArg": true,
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont20RenderToImageOptionsV10fontFamily10lineHeight4size5colorACSS_14CoreFoundation7CGFloatVSgAJ7SwiftUI5ColorVtcfc",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsV10fontFamily10lineHeight4size5colorACSS_12CoreGraphics7CGFloatVSgAJ7SwiftUI5ColorVtcfc",
+            "moduleName": "ExpoFont",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RenderToImageOptions",
+                "printedName": "ExpoFont.RenderToImageOptions",
+                "usr": "s:8ExpoFont20RenderToImageOptionsV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8ExpoFont20RenderToImageOptionsVACycfc",
+            "mangledName": "$s8ExpoFont20RenderToImageOptionsVACycfc",
+            "moduleName": "ExpoFont",
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8ExpoFont20RenderToImageOptionsV",
+        "mangledName": "$s8ExpoFont20RenderToImageOptionsV",
+        "moduleName": "ExpoFont",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Record",
+            "printedName": "Record",
+            "usr": "s:15ExpoModulesCore6RecordP",
+            "mangledName": "$s15ExpoModulesCore6RecordP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Convertible",
+            "printedName": "Convertible",
+            "usr": "s:15ExpoModulesCore11ConvertibleP",
+            "mangledName": "$s15ExpoModulesCore11ConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "AnyArgument",
+            "printedName": "AnyArgument",
+            "usr": "s:15ExpoModulesCore11AnyArgumentP",
+            "mangledName": "$s15ExpoModulesCore11AnyArgumentP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UIFont",
+        "printedName": "UIFont",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "_expo_fontNames",
+            "printedName": "_expo_fontNames(forFamilyName:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@ExpoFont@@objc(cs)UIFont(cm)_expo_fontNamesForFamilyName:",
+            "mangledName": "$sSo6UIFontC8ExpoFontE15_expo_fontNames13forFamilyNameSaySSGSS_tFZ",
+            "moduleName": "ExpoFont",
+            "static": true,
+            "objc_name": "_expo_fontNamesForFamilyName:",
+            "declAttributes": [
+              "Final",
+              "Dynamic",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:objc(cs)UIFont",
+        "moduleName": "UIKit",
+        "isOpen": true,
+        "intro_iOS": "2.0",
+        "objc_name": "UIFont",
+        "declAttributes": [
+          "Available",
+          "ObjC",
+          "SynthesizedProtocol",
+          "NonSendable",
+          "Sendable",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/alanhughes\/Work\/expo\/packages\/precompile\/.build\/expo-font\/generated\/ExpoFont\/ExpoFont\/FontFamilyAliasManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 290,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/alanhughes\/Work\/expo\/packages\/precompile\/.build\/expo-font\/generated\/ExpoFont\/ExpoFont\/FontFamilyAliasManager.swift",
+      "kind": "StringLiteral",
+      "offset": 381,
+      "length": 29,
+      "value": "\"expo.fontfamilyaliasmanager\""
+    },
+    {
+      "filePath": "\/Users\/alanhughes\/Work\/expo\/packages\/precompile\/.build\/expo-font\/generated\/ExpoFont\/ExpoFont\/FontUtilsRecords.swift",
+      "kind": "StringLiteral",
+      "offset": 175,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/alanhughes\/Work\/expo\/packages\/precompile\/.build\/expo-font\/generated\/ExpoFont\/ExpoFont\/FontUtilsRecords.swift",
+      "kind": "IntegerLiteral",
+      "offset": 247,
+      "length": 2,
+      "value": "24"
+    }
+  ]
+}

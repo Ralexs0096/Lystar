@@ -4,10 +4,10 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/lystar-server-e2e"
+      "path": "./apps/lystar-server"
     },
     {
-      "path": "./apps/lystar-server"
+      "path": "./apps/lystar-client"
     }
   ]
 }
