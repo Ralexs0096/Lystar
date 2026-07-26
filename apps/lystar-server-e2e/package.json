@@ -1,0 +1,26 @@
+{
+  "name": "@lystar/lystar-server-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@lystar/lystar-server"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "dependsOn": [
+          "@lystar/lystar-server:build",
+          "@lystar/lystar-server:serve"
+        ],
+        "options": {
+          "jestConfig": "apps/lystar-server-e2e/jest.config.cts",
+          "passWithNoTests": true
+        }
+      }
+    }
+  }
+}
