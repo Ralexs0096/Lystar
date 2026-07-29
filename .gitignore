@@ -58,3 +58,7 @@ npm-debug.*
 *.orig.*
 web-build/
 cache/
+
+# Expo prebuild
+/apps/lystar-client/android/
+/apps/lystar-client/ios/
