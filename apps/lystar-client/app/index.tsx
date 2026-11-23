@@ -2,8 +2,8 @@ import { View, Text } from 'react-native';
 
 export default function Index() {
   return (
-    <View>
-      <Text>Lystar</Text>
+    <View className="flex-1 items-center justify-center">
+      <Text className="text-2xl font-semibold">Lystar</Text>
     </View>
   );
 }
