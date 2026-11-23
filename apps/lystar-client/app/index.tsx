@@ -1,11 +1,9 @@
 import { View, Text } from 'react-native';
 
-export const App = () => {
+export default function Index() {
   return (
     <View>
       <Text>Lystar</Text>
     </View>
   );
-};
-
-export default App;
+}
