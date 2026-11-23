@@ -37,7 +37,13 @@ const config = withNativeWind(
     // Specify folders to watch, in addition to Nx defaults (workspace libraries and node_modules)
     watchFolders: [],
   }),
-  { input: './global.css' },
+  {
+    // Anchored to __dirname: nativewind resolves these against process.cwd(),
+    // which is not guaranteed to be the app directory in an Nx workspace.
+    input: path.resolve(__dirname, 'global.css'),
+    configPath: path.resolve(__dirname, 'tailwind.config.js'),
+    typescriptEnvPath: path.resolve(__dirname, 'nativewind-env.d.ts'),
+  },
 );
 
 // Nx's `withNxMetro` replaces expo's default `nodeModulesPaths` with only the
