@@ -14,7 +14,7 @@ export default function RootLayout() {
   // actually used (post-mount, when the worker is ready).
   return (
     <SafeAreaProvider>
-      {Platform.OS === 'web' ? <Stack /> : <MigratedStack />}
+      {Platform.OS === 'web' ? <Stack screenOptions={{ headerShown: false }} /> : <MigratedStack />}
     </SafeAreaProvider>
   );
 }
@@ -30,5 +30,5 @@ function MigratedStack() {
     return null;
   }
 
-  return <Stack />;
+  return <Stack screenOptions={{ headerShown: false }} />;
 }
