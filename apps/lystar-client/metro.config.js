@@ -25,7 +25,9 @@ const customConfig = {
   },
 };
 
-module.exports = withNativeWind(
+const path = require('path');
+
+const config = withNativeWind(
   withNxMetro(mergeConfig(defaultConfig, customConfig), {
     // Change this to true to see debugging info.
     // Useful if you have issues resolving modules
@@ -37,3 +39,15 @@ module.exports = withNativeWind(
   }),
   { input: './global.css' },
 );
+
+// Nx's `withNxMetro` replaces expo's default `nodeModulesPaths` with only the
+// workspace root. Restore the app-local entry so app-local packages resolve
+// and expo-doctor's metro-config check passes.
+config.resolver.nodeModulesPaths = [
+  ...new Set([
+    ...(config.resolver.nodeModulesPaths ?? []),
+    path.resolve(__dirname, 'node_modules'),
+  ]),
+];
+
+module.exports = config;
