@@ -20,8 +20,8 @@ const customConfig = {
     babelTransformerPath: require.resolve('react-native-svg-transformer'),
   },
   resolver: {
-    assetExts: assetExts.filter((ext) => ext !== 'svg'),
-    sourceExts: [...sourceExts, 'cjs', 'mjs', 'svg'],
+    assetExts: [...assetExts.filter((ext) => ext !== 'svg'), 'wasm'],
+    sourceExts: [...sourceExts, 'cjs', 'mjs', 'svg', 'sql'],
   },
 };
 
