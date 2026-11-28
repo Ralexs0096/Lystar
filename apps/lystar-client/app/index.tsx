@@ -1,5 +1,8 @@
-import { useCallback } from 'react';
+import { useCallback, useState } from 'react';
 import {
+  Dimensions,
+  NativeScrollEvent,
+  NativeSyntheticEvent,
   Pressable,
   ScrollView,
   StatusBar,
@@ -9,6 +12,10 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { MaterialIcons } from '@expo/vector-icons';
+
+const { width: SCREEN_WIDTH } = Dimensions.get('window');
+const CARD_MARGIN = 12; // gap between carousel cards
+const CARD_WIDTH = SCREEN_WIDTH * 0.86;
 
 function Header() {
   const { top } = useSafeAreaInsets();
@@ -26,6 +33,11 @@ function Header() {
           <Text className="text-xl font-bold tracking-tight text-slate-900">
             LyStar
           </Text>
+        </View>
+
+        <View className="flex-row items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1">
+          <View className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+          <Text className="text-xs font-medium text-emerald-700">Sincronizado</Text>
         </View>
       </View>
     </View>
@@ -45,63 +57,221 @@ function Greeting() {
   );
 }
 
-function ActiveListCard() {
-  const handleContinue = useCallback(() => {
-    // TODO: wire to active list route
-  }, []);
+type ListStatus = 'in-progress' | 'pending';
+
+interface ActiveList {
+  id: string;
+  title: string;
+  subtitle: string;
+  status: ListStatus;
+  assignee: string;
+  date: string;
+  spent: string;
+  budget: string;
+  progress: number;
+  productsReady: string;
+}
+
+const ACTIVE_LISTS: ActiveList[] = [
+  {
+    id: '1',
+    title: 'Compras 6 Nov',
+    subtitle: 'Supermercado Central • Creada hoy',
+    status: 'in-progress',
+    assignee: 'Annette',
+    date: 'Hoy',
+    spent: 'C$ 48.50',
+    budget: 'C$ 64.00',
+    progress: 72,
+    productsReady: '18 de 25 productos listos',
+  },
+  {
+    id: '2',
+    title: 'Súper 13 Nov',
+    subtitle: 'Mercado Oriental • Programada',
+    status: 'pending',
+    assignee: 'Alex',
+    date: '13 Nov',
+    spent: 'C$ 0.00',
+    budget: 'C$ 120.00',
+    progress: 0,
+    productsReady: '',
+  },
+];
+
+function ActiveListCard({ list, isLast }: { list: ActiveList; isLast: boolean }) {
+  const inProgress = list.status === 'in-progress';
 
   return (
-    <View className="relative overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm">
-      <View className="absolute -right-12 -top-12 h-48 w-48 rounded-full bg-blue-100/60" />
+    <View
+      className={`relative flex-shrink-0 snap-start flex-col justify-between overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 shadow-sm ${
+        !inProgress ? 'opacity-95' : ''
+      }`}
+      style={{ width: CARD_WIDTH, marginRight: isLast ? 0 : CARD_MARGIN }}
+    >
+      <View className="absolute -right-10 -top-10 h-36 w-36 rounded-full bg-blue-50/70" />
 
-      <View className="relative z-10 flex-row items-center gap-2">
-        <View className="flex-row items-center gap-1.5 rounded-full border border-blue-200/80 bg-blue-50 px-2.5 py-1">
-          <View className="h-1.5 w-1.5 rounded-full bg-blue-600" />
-          <Text className="text-[11px] font-bold tracking-wide text-blue-700">
-            Lista Activa
+      <View className="gap-3.5">
+        <View className="relative z-10 flex-row items-center justify-between gap-2">
+          <View className="flex-row flex-wrap items-center gap-2">
+            <View
+              className={`flex-row items-center gap-1.5 rounded-full border px-2.5 py-1 ${
+                inProgress
+                  ? 'border-emerald-200 bg-emerald-50'
+                  : 'border-slate-200 bg-slate-100'
+              }`}
+            >
+              <View
+                className={`h-1.5 w-1.5 rounded-full ${
+                  inProgress ? 'bg-emerald-500' : 'bg-slate-400'
+                }`}
+              />
+              <Text
+                className={`text-[11px] font-bold tracking-wide ${
+                  inProgress ? 'text-emerald-700' : 'text-slate-600'
+                }`}
+              >
+                {inProgress ? 'En curso' : 'Pendiente'}
+              </Text>
+            </View>
+
+            <View className="flex-row items-center gap-1 rounded-full border border-blue-200 bg-blue-50 px-2.5 py-1">
+              <MaterialIcons name="person" size={14} color="#1d4ed8" />
+              <Text className="text-[11px] font-medium text-blue-700">
+                Para {list.assignee}
+              </Text>
+            </View>
+          </View>
+          <Text className="text-xs font-medium text-slate-400">{list.date}</Text>
+        </View>
+
+        <View className="relative z-10 flex-col">
+          <Text className="text-[20px] font-bold leading-snug tracking-tight text-slate-900">
+            {list.title}
           </Text>
+          <Text className="mt-0.5 text-xs text-slate-500">{list.subtitle}</Text>
         </View>
-      </View>
 
-      <Text className="relative z-10 mt-3 text-[22px] font-bold tracking-tight text-slate-900">
-        Compras Noviembre
-      </Text>
-
-      <View className="relative z-10 mt-4 flex-row gap-3 rounded-xl border border-slate-100 bg-slate-50 p-3.5">
-        <View className="flex-1">
-          <Text className="text-xs font-medium text-slate-500">Total Gastado</Text>
-          <View className="mt-0.5 flex-row items-baseline gap-1">
-            <Text className="text-2xl font-bold text-blue-600">C$ 48.50</Text>
-            <Text className="text-[11px] font-medium text-slate-400">NIO</Text>
+        <View className="relative z-10 flex-row gap-2 rounded-xl border border-slate-100 bg-slate-50 p-3">
+          <View className="flex-1">
+            <Text className="text-xs font-medium text-slate-500">Total Gastado</Text>
+            <View className="mt-0.5 flex-row items-baseline gap-1">
+              <Text
+                className={`text-xl font-bold ${
+                  inProgress ? 'text-blue-600' : 'text-slate-400'
+                }`}
+              >
+                {list.spent}
+              </Text>
+              {inProgress ? (
+                <Text className="text-[10px] font-medium text-slate-400">NIO</Text>
+              ) : null}
+            </View>
+          </View>
+          <View className="flex-1 border-l border-slate-200/60 pl-3">
+            <Text className="text-xs font-medium text-slate-500">Presupuesto Est.</Text>
+            <Text className="mt-0.5 text-xl font-bold text-slate-800">
+              {list.budget}
+            </Text>
           </View>
         </View>
-        <View className="flex-1 border-l border-slate-200/60 pl-3">
-          <Text className="text-xs font-medium text-slate-500">Presupuesto Est.</Text>
-          <View className="mt-0.5 flex-row items-baseline gap-1.5">
-            <Text className="text-2xl font-bold text-slate-800">C$ 64.00</Text>
+
+        {inProgress ? (
+          <View className="relative z-10 gap-1.5">
+            <View className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
+              <View
+                className="h-full rounded-full bg-blue-600"
+                style={{ width: `${list.progress}%` }}
+              />
+            </View>
+            <View className="flex-row items-center justify-between text-xs">
+              <Text className="font-medium text-slate-500">
+                {list.productsReady}
+              </Text>
+              <Text className="font-label-sm font-bold text-blue-700">
+                {list.progress}%
+              </Text>
+            </View>
           </View>
-          <Text className="text-xs font-bold text-blue-700">C$ 312.80</Text>
+        ) : null}
+      </View>
+
+      <View className="pt-2">
+        {inProgress ? (
+          <TouchableOpacity
+            activeOpacity={0.9}
+            className="min-h-[46px] flex-row items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 shadow-sm shadow-blue-600/25"
+          >
+            <MaterialIcons name="shopping-cart" size={20} color="#ffffff" />
+            <Text className="text-sm font-semibold text-white">Continuar Compra</Text>
+          </TouchableOpacity>
+        ) : (
+          <TouchableOpacity
+            activeOpacity={0.9}
+            className="min-h-[46px] flex-row items-center justify-center gap-1.5 rounded-xl border border-slate-200/70 bg-slate-100 px-4"
+          >
+            <MaterialIcons name="visibility" size={18} color="#64748b" />
+            <Text className="text-sm font-semibold text-slate-700">Ver detalle</Text>
+          </TouchableOpacity>
+        )}
+      </View>
+    </View>
+  );
+}
+
+function ActiveListsCarousel() {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const onScroll = useCallback(
+    (event: NativeSyntheticEvent<NativeScrollEvent>) => {
+      const offset = event.nativeEvent.contentOffset.x;
+      const index = Math.round(offset / (CARD_WIDTH + CARD_MARGIN));
+      setActiveIndex(Math.max(0, Math.min(index, ACTIVE_LISTS.length - 1)));
+    },
+    []
+  );
+
+  return (
+    <View className="gap-2.5">
+      <View className="flex-row items-center justify-between px-0.5">
+        <View className="flex-row items-center gap-2">
+          <Text className="text-base font-bold text-slate-900">Listas Activas</Text>
+          <View className="rounded-full border border-blue-200/70 bg-blue-50 px-2 py-0.5">
+            <Text className="text-xs font-bold text-blue-700">
+              {ACTIVE_LISTS.length}
+            </Text>
+          </View>
+        </View>
+        <View className="flex-row items-center gap-1.5">
+          {ACTIVE_LISTS.map((_, i) => (
+            <View
+              key={i}
+              className={`h-2 w-2 rounded-full ${
+                i === activeIndex ? 'bg-blue-600' : 'bg-slate-300'
+              }`}
+            />
+          ))}
         </View>
       </View>
 
-      <View className="relative z-10 mt-4 gap-2.5">
-        <TouchableOpacity
-          activeOpacity={0.9}
-          className="min-h-[50px] flex-row items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 shadow-sm shadow-blue-600/25"
-          onPress={handleContinue}
-        >
-          <MaterialIcons name="shopping-cart-checkout" size={22} color="#ffffff" />
-          <Text className="text-base font-semibold text-white">Continuar Compra</Text>
-        </TouchableOpacity>
-
-        <TouchableOpacity
-          activeOpacity={0.9}
-          className="min-h-[46px] flex-row items-center justify-center gap-1.5 rounded-xl border border-slate-200/70 bg-slate-100 px-4"
-        >
-          <MaterialIcons name="format-list-bulleted" size={20} color="#64748b" />
-          <Text className="text-sm font-semibold text-slate-700">Ver lista completa</Text>
-        </TouchableOpacity>
-      </View>
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        decelerationRate="fast"
+        snapToInterval={CARD_WIDTH + CARD_MARGIN}
+        snapToAlignment="start"
+        contentContainerStyle={{ paddingRight: SCREEN_WIDTH - CARD_WIDTH }}
+        onScroll={onScroll}
+        scrollEventThrottle={16}
+      >
+        {ACTIVE_LISTS.map((list, index) => (
+          <ActiveListCard
+            key={list.id}
+            list={list}
+            isLast={index === ACTIVE_LISTS.length - 1}
+          />
+        ))}
+      </ScrollView>
     </View>
   );
 }
@@ -175,7 +345,7 @@ function ToolModule({
 }) {
   return (
     <Pressable
-      className={`min-h-[142px] justify-between rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm active:scale-[0.97] ${hoverBorder ?? ''}`}
+      className={`min-h-[142px] justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm active:scale-[0.97] ${hoverBorder ?? ''}`}
     >
       <View className="w-full flex-row items-center justify-between">
         <View
@@ -227,7 +397,7 @@ function ToolsGrid() {
             iconColor="#2563eb"
             iconBg="#eff6ff"
             title="Nueva Lista"
-            subtitle="Planificar mensual con precios base"
+            subtitle="Planificar y asignar compra"
             hoverBorder="active:border-blue-300"
           />
         </View>
@@ -237,7 +407,7 @@ function ToolsGrid() {
             iconColor="#2563eb"
             iconBg="#eff6ff"
             title="Catálogo"
-            subtitle="142 productos y precios fijos"
+            subtitle="142 productos y precios base"
             badge="Ayer"
             hoverBorder="active:border-blue-300"
           />
@@ -260,7 +430,7 @@ function ToolsGrid() {
             iconColor="#d97706"
             iconBg="#fffbeb"
             title="Historial"
-            subtitle="Clonar compras y auditar precios"
+            subtitle="28 listas cerradas"
             badge="28 listas"
             hoverBorder="active:border-amber-300"
           />
@@ -285,7 +455,7 @@ export default function HomeScreen() {
         showsVerticalScrollIndicator={false}
       >
         <Greeting />
-        <ActiveListCard />
+        <ActiveListsCarousel />
         <PriceAlertCard />
         <ToolsGrid />
       </ScrollView>
