@@ -4,6 +4,7 @@
 dist
 tmp
 out-tsc
+*.tsbuildinfo
 
 # dependencies
 node_modules
@@ -62,3 +63,6 @@ cache/
 # Expo prebuild
 /apps/lystar-client/android/
 /apps/lystar-client/ios/
+
+/apps/lystar-client/.expo/
+/apps/lystar-client/assets/reference/

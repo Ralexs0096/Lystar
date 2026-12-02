@@ -1,7 +1,10 @@
 {
   "extends": "../../tsconfig.base.json",
   "files": [],
-  "include": [],
+  "include": [
+    "nativewind-env.d.ts",
+    "/Users/ralexs/Desktop/Dev/PROJECTS/PERSONAL/lystar/apps/lystar-client/nativewind-env.d.ts"
+  ],
   "references": [
     {
       "path": "./tsconfig.app.json"
