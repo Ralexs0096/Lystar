@@ -1,38 +1,39 @@
 import '../global.css';
 
-import { useMigrations } from 'drizzle-orm/expo-sqlite/migrator';
 import { Stack } from 'expo-router';
+import { useState } from 'react';
 import { Platform, Text } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
-import migrations from '../src/db/drizzle/migrations';
 import { getDb } from '../src/db/client';
 
 export default function RootLayout() {
-  // expo-sqlite's sync API throws on web until its SQLite worker has finished
-  // loading, so the web tree skips the migration gate until the database is
-  // actually used (post-mount, when the worker is ready).
+  // Migrations run synchronously the first time the database is opened, so
+  // eagerly opening it here surfaces failures with a readable message. On web
+  // expo-sqlite's sync API throws until its SQLite worker has finished
+  // loading, so web skips the eager open and runs migrations lazily on the
+  // first database access (post-mount, when the worker is ready).
+  const [migrationError] = useState(() => openNativeDatabase());
+
+  if (migrationError) {
+    return <Text>Database migration failed: {migrationError.message}</Text>;
+  }
+
   return (
     <SafeAreaProvider>
-      {Platform.OS === 'web' ? (
-        <Stack screenOptions={{ headerShown: false }} />
-      ) : (
-        <MigratedStack />
-      )}
+      <Stack screenOptions={{ headerShown: false }} />
     </SafeAreaProvider>
   );
 }
 
-function MigratedStack() {
-  const { success, error } = useMigrations(getDb(), migrations);
-
-  if (error) {
-    return <Text>Database migration failed: {error.message}</Text>;
-  }
-
-  if (!success) {
+function openNativeDatabase(): Error | null {
+  if (Platform.OS === 'web') {
     return null;
   }
-
-  return <Stack screenOptions={{ headerShown: false }} />;
+  try {
+    getDb();
+    return null;
+  } catch (error) {
+    return error instanceof Error ? error : new Error(String(error));
+  }
 }
