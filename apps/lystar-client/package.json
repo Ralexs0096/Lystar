@@ -12,6 +12,7 @@
     "drizzle-orm": "*",
     "expo": "*",
     "expo-constants": "*",
+    "expo-crypto": "*",
     "expo-linking": "*",
     "expo-router": "*",
     "expo-splash-screen": "*",
