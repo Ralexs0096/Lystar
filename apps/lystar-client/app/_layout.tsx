@@ -1,45 +1,52 @@
 import '../global.css';
 
-import { useMigrations } from 'drizzle-orm/expo-sqlite/migrator';
 import { useDrizzleStudio } from 'expo-drizzle-studio-plugin';
 import { Stack } from 'expo-router';
+import { useState } from 'react';
 import { Platform, Text } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
-import migrations from '../src/db/drizzle/migrations';
 import { getDb, getExpoSqliteDb } from '../src/db/client';
 
 export default function RootLayout() {
-  // expo-sqlite's sync API throws on web until its SQLite worker has finished
-  // loading, so the web tree skips the migration gate until the database is
-  // actually used (post-mount, when the worker is ready).
+  // Migrations run synchronously the first time the database is opened, so
+  // eagerly opening it here surfaces failures with a readable message. On web
+  // expo-sqlite's sync API throws until its SQLite worker has finished
+  // loading, so web skips the eager open and runs migrations lazily on the
+  // first database access (post-mount, when the worker is ready).
+  const [migrationError] = useState(() => openNativeDatabase());
+
+  // Drizzle Studio dev tools, opened with shift + m in the `expo start`
+  // terminal. Dev only: the plugin no-ops in production builds and the
+  // __DEV__ check keeps that explicit at the call site. Not on web, which
+  // the plugin does not support. Guarded on the open error too: getDb()
+  // throws on a failed migration run, and re-throwing here would replace
+  // the error screen below with a render crash.
+  useDrizzleStudio(
+    __DEV__ && Platform.OS !== 'web' && !migrationError
+      ? getExpoSqliteDb()
+      : null,
+  );
+
+  if (migrationError) {
+    return <Text>Database migration failed: {migrationError.message}</Text>;
+  }
+
   return (
     <SafeAreaProvider>
-      {Platform.OS === 'web' ? (
-        <Stack screenOptions={{ headerShown: false }} />
-      ) : (
-        <MigratedStack />
-      )}
+      <Stack screenOptions={{ headerShown: false }} />
     </SafeAreaProvider>
   );
 }
 
-function MigratedStack() {
-  const { success, error } = useMigrations(getDb(), migrations);
-
-  // Drizzle Studio dev tools, opened with shift + m in the `expo start`
-  // terminal. Dev only: the plugin no-ops in production builds and the
-  // __DEV__ check keeps that explicit at the call site. This subtree never
-  // mounts on web, where the plugin is unsupported, so no platform guard.
-  useDrizzleStudio(__DEV__ ? getExpoSqliteDb() : null);
-
-  if (error) {
-    return <Text>Database migration failed: {error.message}</Text>;
-  }
-
-  if (!success) {
+function openNativeDatabase(): Error | null {
+  if (Platform.OS === 'web') {
     return null;
   }
-
-  return <Stack screenOptions={{ headerShown: false }} />;
+  try {
+    getDb();
+    return null;
+  } catch (error) {
+    return error instanceof Error ? error : new Error(String(error));
+  }
 }
