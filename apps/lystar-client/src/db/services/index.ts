@@ -23,6 +23,15 @@ export function createServices(db: Db) {
   };
 }
 
+/**
+ * The composed service container — the type consumers (UI hooks, zustand
+ * stores, tests) annotate their services object with instead of repeating
+ * `ReturnType<typeof createServices>` by hand:
+ *
+ * ```ts
+ * const services: Services = createServices(getDb());
+ * ```
+ */
 export type Services = ReturnType<typeof createServices>;
 
 export * from './catalog.service';
