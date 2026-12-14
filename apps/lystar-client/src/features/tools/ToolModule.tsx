@@ -1,4 +1,5 @@
 import { MaterialIcons } from '@expo/vector-icons';
+import { router } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 
 import { ToolModuleItem } from '../../features/tools/tools.data';
@@ -13,10 +14,12 @@ export function ToolModule({
   metric,
   progress,
   hoverBorder,
+  href,
 }: ToolModuleItem) {
   return (
     <Pressable
       className={`min-h-[142px] justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm active:scale-[0.97] ${hoverBorder ?? ''}`}
+      onPress={href ? () => router.push(href) : undefined}
     >
       <View className="w-full flex-row items-center justify-between">
         <View

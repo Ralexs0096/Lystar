@@ -10,6 +10,8 @@ export interface ToolModuleItem {
   metric?: string;
   progress?: number;
   hoverBorder?: string;
+  /** Expo Router path opened when the tool card is pressed. */
+  href?: `/${string}`;
 }
 
 export const TOOL_MODULES: ToolModuleItem[] = [
@@ -29,6 +31,7 @@ export const TOOL_MODULES: ToolModuleItem[] = [
     subtitle: '142 productos y precios base',
     badge: 'Ayer',
     hoverBorder: 'active:border-blue-300',
+    href: '/catalog',
   },
   {
     icon: 'insights',
