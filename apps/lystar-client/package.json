@@ -13,6 +13,7 @@
     "expo": "*",
     "expo-constants": "*",
     "expo-crypto": "*",
+    "expo-drizzle-studio-plugin": "*",
     "expo-linking": "*",
     "expo-router": "*",
     "expo-splash-screen": "*",

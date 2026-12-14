@@ -15,6 +15,7 @@
     "expo": "~58.1.0",
     "expo-constants": "~58.0.16",
     "expo-crypto": "~58.0.9",
+    "expo-drizzle-studio-plugin": "^0.2.1",
     "expo-linking": "~58.0.17",
     "expo-router": "~58.0.33",
     "expo-splash-screen": "~58.0.15",
@@ -50,7 +51,9 @@
     "@swc/helpers": "~0.5.18",
     "@types/node": "^22.0.0",
     "@types/react": "^19.2.0",
+    "babel-plugin-inline-import": "^3.0.0",
     "babel-preset-expo": "~58.0.26",
+    "drizzle-kit": "^0.31.11",
     "esbuild": "^0.27.0",
     "eslint": "^9.8.0",
     "eslint-config-prettier": "^10.0.0",
@@ -58,14 +61,12 @@
     "eslint-plugin-jsx-a11y": "6.10.1",
     "eslint-plugin-react": "^7.35.0",
     "eslint-plugin-react-hooks": "5.0.0",
+    "jest-expo": "~58.0.16",
     "nx": "23.1.0",
     "prettier": "~3.6.2",
     "tslib": "^2.3.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.58.0",
-    "babel-plugin-inline-import": "^3.0.0",
-    "drizzle-kit": "^0.31.11",
-    "jest-expo": "~58.0.16"
+    "typescript-eslint": "^8.58.0"
   },
   "workspaces": [
     "apps/*"
