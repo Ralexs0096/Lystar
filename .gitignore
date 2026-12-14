@@ -67,3 +67,4 @@ cache/
 /apps/lystar-client/.expo/
 /apps/lystar-client/assets/reference/
 logs/
+/apps/lystar-client/docs/stitch/*
