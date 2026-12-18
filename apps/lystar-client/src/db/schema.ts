@@ -70,6 +70,10 @@ export const users = sqliteTable('users', {
   name: text('name').notNull(),
   email: text('email'),
   avatarUrl: text('avatar_url'),
+  // Onboarding answer, consumed later by the settings app. Nullable: the
+  // column ships with migration v4, before which no install has a value,
+  // and a fresh install has not completed onboarding at seed time either.
+  favoriteColor: text('favorite_color'),
   createdAt: createdAt(),
   updatedAt: updatedAt(),
   deletedAt: text('deleted_at'),
@@ -260,6 +264,17 @@ export const priceHistory = sqliteTable(
   ],
 );
 
+/**
+ * Generic key/value store for app-level preferences, written by the
+ * onboarding flow (`onboarding_completed`) and by future settings screens.
+ * Deliberately separate from `sync_info`, which is the migration version
+ * store and nothing else.
+ */
+export const appSettings = sqliteTable('app_settings', {
+  key: text('key').primaryKey(),
+  value: text('value').notNull(),
+});
+
 export type User = typeof users.$inferSelect;
 export type NewUser = typeof users.$inferInsert;
 export type Category = typeof categories.$inferSelect;
@@ -274,3 +289,5 @@ export type PriceReconciliation = typeof priceReconciliations.$inferSelect;
 export type NewPriceReconciliation = typeof priceReconciliations.$inferInsert;
 export type PriceHistoryEntry = typeof priceHistory.$inferSelect;
 export type NewPriceHistoryEntry = typeof priceHistory.$inferInsert;
+export type AppSetting = typeof appSettings.$inferSelect;
+export type NewAppSetting = typeof appSettings.$inferInsert;
