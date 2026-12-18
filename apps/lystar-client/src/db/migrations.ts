@@ -218,4 +218,22 @@ export const migrations: Migration[] = [
         ON price_history (sync_status);
     `,
   },
+  {
+    version: 4,
+    description: 'Onboarding: users.favorite_color and app_settings store',
+    up: `
+      -- The idempotent CREATE comes first: execSync aborts on the first
+      -- throwing statement, and the runner swallows "duplicate column"
+      -- errors from the ALTER. With the ALTER first, an install that
+      -- crashed between the ALTER and the version bump would re-run this
+      -- migration, tolerate the duplicate, bump the version — and never
+      -- create app_settings. This order makes every partial apply converge.
+      CREATE TABLE IF NOT EXISTS app_settings (
+        key TEXT PRIMARY KEY NOT NULL,
+        value TEXT NOT NULL
+      );
+
+      ALTER TABLE users ADD COLUMN favorite_color TEXT;
+    `,
+  },
 ];
