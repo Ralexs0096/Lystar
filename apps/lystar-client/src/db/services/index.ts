@@ -2,6 +2,7 @@ import type { Db } from '../client';
 
 import { createCatalogService } from './catalog.service';
 import { createItemExecutionService } from './item-execution.service';
+import { createOnboardingService } from './onboarding.service';
 import { createReconciliationService } from './reconciliation.service';
 import { createReportingService } from './reporting.service';
 import { createShoppingListService } from './shopping-list.service';
@@ -20,6 +21,7 @@ export function createServices(db: Db) {
     itemExecution: createItemExecutionService(db),
     reconciliations: createReconciliationService(db),
     reporting: createReportingService(db),
+    onboarding: createOnboardingService(db),
   };
 }
 
@@ -39,3 +41,4 @@ export * from './shopping-list.service';
 export * from './item-execution.service';
 export * from './reconciliation.service';
 export * from './reporting.service';
+export * from './onboarding.service';
